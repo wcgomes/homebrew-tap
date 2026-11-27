@@ -4,9 +4,9 @@
 class Adevcontainer < Formula
   desc "Native Swift CLI for devcontainer.json on Apple container"
   homepage "https://github.com/wcgomes/apple-devcontainers"
-  version "0.11.0"
+  version "0.11.1"
   url "https://github.com/wcgomes/apple-devcontainers/releases/download/v#{version}/adevcontainer-macos-arm64.tar.gz"
-  sha256 "3ad873933b9c797069305a5af2af34742418735e70cf1cdf2891801ad633bfe5"
+  sha256 "a43f6c2b634cbe1d9c6558beacd336545a6ad50c5f4dc11da24b0e9e16ce54a0"
   license "MIT"
 
   depends_on macos: :tahoe # macOS 26+
